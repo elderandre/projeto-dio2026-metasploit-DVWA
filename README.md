@@ -1,2 +1,2 @@
-# projeto-medusa-for-a-bruta
+# projeto-dio
 Bootcamp Cloud Security – DIO / 2026
